@@ -1,0 +1,7 @@
+import requests
+import json
+
+# Script instructions to extract chart data and submit to repository
+# 1. Access chart endpoint
+# 2. Parse date codes and revenue values
+# 3. Commit JSON containing assignment and values to GitHub
